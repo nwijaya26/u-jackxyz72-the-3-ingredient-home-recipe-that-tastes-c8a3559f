@@ -1,8 +1,11 @@
 import os
 
+# Trick: lift each mussel as it pops (never overcooked), reduce the briny
+# liquor, then mount the remaining butter into it for a glossy broth.
 LINE = (
-    "200g spaghetti, 400g canned tomatoes, 6 anchovies: melt till vanish\u2014no fish, "
-    "just depth\u2014simmer 12 min, finish in sauce + pasta water: silky trattoria gloss."
+    "1kg mussels, 60g salted butter, 4 garlic cloves: sizzle garlic in half "
+    "the butter, steam 3 min, lift as they pop; reduce liquor, mount "
+    "rest\u2014glossy bistro broth."
 )
 
 
