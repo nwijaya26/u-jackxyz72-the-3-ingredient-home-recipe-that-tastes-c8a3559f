@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Spaghetti, canned tomatoes, anchovies: melt 6 anchovies till they vanish, "
-    "simmer tomatoes 12 min, finish pasta in sauce with its water\u2014glossy, briny, deep."
+    "200g spaghetti, 400g canned tomatoes, 6 anchovies: melt till vanish\u2014no fish, "
+    "just depth\u2014simmer 12 min, finish in sauce + pasta water: silky trattoria gloss."
 )
 
 
